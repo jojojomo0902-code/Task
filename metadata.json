@@ -1,0 +1,8 @@
+{
+  "name": "StudySync",
+  "description": "A soft minimalist study productivity app with task tracking, calendar management, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
